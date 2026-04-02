@@ -1,0 +1,5 @@
+[02-Apr-2026 08:02:37 UTC] PHP Warning:  fopen(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/northsub/public_html/xray-install.php on line 10
+[02-Apr-2026 08:02:37 UTC] PHP Warning:  fopen(https://github.com/XTLS/Xray-core/releases/download/v26.3.27/Xray-linux-64.zip): Failed to open stream: no suitable wrapper could be found in /home/northsub/public_html/xray-install.php on line 10
+[02-Apr-2026 08:02:37 UTC] PHP Deprecated:  ZipArchive::open(): Using empty file as ZipArchive is deprecated in /home/northsub/public_html/xray-install.php on line 15
+[02-Apr-2026 08:02:37 UTC] PHP Warning:  chmod(): No such file or directory in /home/northsub/public_html/xray-install.php on line 27
+[02-Apr-2026 08:02:37 UTC] PHP Warning:  unlink(/home/northsub/public_html/Xray-linux-64.zip): No such file or directory in /home/northsub/public_html/xray-install.php on line 42

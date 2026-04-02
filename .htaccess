@@ -1,0 +1,9 @@
+RewriteEngine On
+
+<Files "data.json">
+    Require all denied
+</Files>
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^sub/([a-fA-F0-9]{16,128})/?$ sub.php?token=$1 [L,QSA]
